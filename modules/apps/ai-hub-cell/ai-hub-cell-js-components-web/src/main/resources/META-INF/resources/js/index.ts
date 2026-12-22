@@ -44,4 +44,7 @@ export type {
 	ReportFeedbackSurface,
 } from './ReportFeedback/api';
 export {default as WritingAssistant} from './WritingAssistant/WritingAssistant';
+export {default as RemoteAIAssistantTriggerButton} from './loader/RemoteAIAssistantTriggerButton';
+export {default as RemoteWritingAssistant} from './loader/RemoteWritingAssistant';
+export {default as loadAIAssistant} from './loader/loadAIAssistant';
 export {default as renderAIAssistantTrigger} from './renderAIAssistantTrigger';
